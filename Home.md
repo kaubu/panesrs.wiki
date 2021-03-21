@@ -4,6 +4,6 @@ The current version is `0.2.1`, which you can install [here](https://github.com/
 
 ## Commands
 *command (aliases) - explanation*
-* help - Shows a list of commands.
-* quit (exit/q) - Shuts down Panes.
-* version (v/ver) - Displays the current version of Panes.
+* `help` - Shows a list of commands.
+* `quit` (`exit`/`q`) - Shuts down Panes.
+* `version` (`v`/`ver`) - Displays the current version of Panes.
